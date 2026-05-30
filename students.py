@@ -1,0 +1,1 @@
+import pandas as pd\n\n# Create a DataFrame\ndata = {'Name': ['Tom', 'Nick', 'John'], 'Age': [20, 21, 19], 'Score': [90, 85, 88]}\n\n# Create DataFrame\ndf = pd.DataFrame(data)\n\n# Group by 'Age' and sort by 'Score'\nprint(df.sort_values(by='Score').groupby('Age'))
